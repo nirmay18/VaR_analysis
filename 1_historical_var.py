@@ -1,4 +1,5 @@
 """
+Hi!
 Historical Simulation VaR
 ==========================
 Empirical (non-parametric) VaR estimated directly from the rolling
