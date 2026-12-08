@@ -46,7 +46,7 @@ These fat, left-skewed tails drive every result below.
 
 ## Models
 
-Confidence level $c \in \{95\%, 99\%\}$; VaR is quoted as a positive loss.
+Confidence level of 95% and 99% VaR is quoted as a positive loss.
 
 | # | Model | Volatility | Tail shape | Code |
 |---|---|---|---|---|
